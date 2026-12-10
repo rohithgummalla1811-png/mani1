@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Ruthala Manikanta Swamy - B.Tech CSE</title>
+    <style>
+        :root {
+            --primary-color: #1e293b;
+            --accent-color: #2563eb;
+            --text-main: #334155;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --bg-body: #f1f5f9;
+            --bg-card: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 45px 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Header Section */
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .header-left h1 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            letter-spacing: -0.5px;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+
+        .header-left .tagline {
+            font-size: 1.05rem;
+            color: var(--accent-color);
+            font-weight: 600;
+        }
+
+        .header-left .reg-no {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .header-right {
+            text-align: right;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .header-right a {
+            color: var(--text-main);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .header-right a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-size: 1.15rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+        }
+
+        /* Summary */
+        .summary p {
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        /* Education & Experience Entries */
+        .entry {
+            margin-bottom: 16px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--primary-color);
+        }
+
+        .entry-date {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .entry-subtitle {
+            font-size: 0.93rem;
+            color: var(--accent-color);
+            font-weight: 500;
+            margin-bottom: 6px;
+        }
+
+        ul {
+            padding-left: 20px;
+            font-size: 0.93rem;
+        }
+
+        li {
+            margin-bottom: 4px;
+        }
+
+        /* Skills Grid */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            font-size: 0.93rem;
+        }
+
+        .skill-category strong {
+            color: var(--primary-color);
+        }
+
+        /* Print Optimization */
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .resume-container {
+                padding: 25px 20px;
+            }
+            .header-right {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- Header -->
+        <header>
+            <div class="header-left">
+                <h1>Ruthala Manikanta Swamy</h1>
+                <div class="tagline">B.Tech in Computer Science & Engineering</div>
+                <div class="reg-no">Registration No: 24BCE7575 | VIT-AP University</div>
+            </div>
+            <div class="header-right">
+                <div>+91 98480 12345</div>
+                <div><a href="mailto:manikanta.24bce7575@vitapstudent.ac.in">manikanta.24bce7575@vitapstudent.ac.in</a></div>
+                <div>
+                    <a href="https://github.com/Mani2134R" target="_blank">GitHub (Mani2134R)</a> &bull; 
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                </div>
+                <div>Amaravati, Andhra Pradesh, India</div>
+            </div>
+        </header>
+
+        <!-- Career Objective / Summary -->
+        <section class="summary">
+            <h2>Professional Summary</h2>
+            <p>
+                Motivated and detail-oriented Computer Science undergraduate at VIT-AP University (CGPA: 8.7) with a strong foundation in data structures, algorithms, and full-stack web development. Passionate about building clean, scalable software solutions and applying strong analytical skills in collaborative engineering environments.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">VIT-AP University, Amaravati</span>
+                    <span class="entry-date">2024 – 2028 (Expected)</span>
+                </div>
+                <div class="entry-subtitle">Bachelor of Technology (B.Tech) in Computer Science & Engineering</div>
+                <ul>
+                    <li><strong>CGPA:</strong> 8.7 / 10.0</li>
+                    <li><strong>Relevant Coursework:</strong> Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Senior Secondary Education (Class XII)</span>
+                    <span class="entry-date">2022 – 2024</span>
+                </div>
+                <div class="entry-subtitle">SCC Junior College</div>
+                <ul>
+                    <li><strong>Percentage:</strong> 98% (Mathematics, Physics, Chemistry)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <strong>Languages:</strong> C, C++, Java, Python, JavaScript
+                </div>
+                <div class="skill-category">
+                    <strong>Web Technologies:</strong> HTML5, CSS3, React.js, Node.js
+                </div>
+                <div class="skill-category">
+                    <strong>Databases:</strong> MySQL, MongoDB
+                </div>
+                <div class="skill-category">
+                    <strong>Tools & Platforms:</strong> Git, GitHub, VS Code, Linux
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Dev1 Web Development Portfolio (<a href="https://github.com/Mani2134R/dev1" target="_blank" style="color: var(--accent-color); text-decoration: none;">GitHub Repo</a>)</span>
+                    <span class="entry-date">HTML5, CSS3, Git</span>
+                </div>
+                <ul>
+                    <li>Designed and built responsive web interfaces, including a student registration portal and a print-ready digital resume using semantic HTML and modern CSS.</li>
+                    <li>Configured repository workflows, branching, and version tracking using Git and GitHub.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Smart Student Task & Attendance Tracker</span>
+                    <span class="entry-date">Python, MySQL, JavaScript</span>
+                </div>
+                <ul>
+                    <li>Developed a lightweight command-line and web dashboard to help undergraduates track course attendance thresholds and assignment deadlines.</li>
+                    <li>Structured normalized relational tables in MySQL to store subject-wise attendance logs and generate automated shortage alerts.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Achievements & Extracurriculars -->
+        <section>
+            <h2>Certifications & Activities</h2>
+            <ul>
+                <li><strong>Technical Club Member, VIT-AP:</strong> Actively participated in coding workshops, peer code reviews, and campus hackathons.</li>
+                <li><strong>Competitive Programming:</strong> Solved 150+ algorithmic and data structure problems across LeetCode and HackerRank.</li>
